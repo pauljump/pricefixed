@@ -154,30 +154,30 @@ shows up as broken, not as silence.
 
 | source | status | listings | note |
 |---|---|---|---|
-| `appfolio` | 🟢 live | 18 |  |
-| `avalonbay` | 🟢 live | 218 |  |
+| `appfolio` | 🟢 live | 17 |  |
+| `avalonbay` | 🟢 live | 219 |  |
 | `brodsky` | 🟢 live | 6 |  |
 | `ccmanagers` | 🟢 live | 1 |  |
-| `corcoran` | 🟢 live | 2155 |  |
-| `dermot` | 🟢 live | 65 |  |
-| `durst` | 🟢 live | 21 |  |
-| `elliman` | 🟢 live | 2417 |  |
-| `glenwood` | 🟢 live | 34 |  |
-| `greystar` | 🟢 live | 3 |  |
+| `corcoran` | 🟢 live | 2173 |  |
+| `dermot` | 🟢 live | 64 |  |
+| `durst` | 🟢 live | 22 |  |
+| `elliman` | 🟢 live | 2416 |  |
+| `glenwood` | 🟢 live | 33 |  |
+| `greystar` | 🟢 live | 8 |  |
 | `lisamgmt` | 🟢 live | 17 |  |
-| `manhattanskyline` | 🟢 live | 19 |  |
-| `mirador` | 🟢 live | 11 |  |
-| `nooklyn` | 🟢 live | 873 |  |
-| `ogdencap` | 🟢 live | 36 |  |
+| `manhattanskyline` | 🟢 live | 21 |  |
+| `mirador` | 🟢 live | 12 |  |
+| `nooklyn` | 🟢 live | 879 |  |
+| `ogdencap` | 🟢 live | 38 |  |
 | `olnick` | 🟢 live | 14 |  |
 | `relatedrentals` | 🟢 live | 85 |  |
-| `rockrose` | 🟢 live | 49 |  |
-| `rudin` | 🟢 live | 10 |  |
-| `spherexx` | 🟢 live | 34 |  |
+| `rockrose` | 🟢 live | 50 |  |
+| `rudin` | 🟢 live | 11 |  |
+| `spherexx` | 🟢 live | 36 |  |
 | `stonehenge` | 🟢 live | 51 |  |
 | `stuytown` | 🟢 live | 204 |  |
-| `tfcornerstone` | 🟢 live | 125 |  |
-| `udr` | 🟢 live | 51 |  |
+| `tfcornerstone` | 🟢 live | 126 |  |
+| `udr` | 🟢 live | 52 |  |
 | `securecafe` | 🔴 down | — | returned 0 listings |
 <!-- FEED-STATUS:END -->
 
