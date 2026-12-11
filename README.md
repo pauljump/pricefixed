@@ -150,34 +150,34 @@ maintenance is part of the work. Every feed is health-checked; when one breaks i
 shows up as broken, not as silence.
 
 <!-- FEED-STATUS:START -->
-**Feed status** — 23/25 live, checked 2026-12-10
+**Feed status** — 24/25 live, checked 2026-12-11
 
 | source | status | listings | note |
 |---|---|---|---|
-| `appfolio` | 🟢 live | 17 |  |
-| `avalonbay` | 🟢 live | 214 |  |
+| `appfolio` | 🟢 live | 18 |  |
+| `avalonbay` | 🟢 live | 215 |  |
 | `brodsky` | 🟢 live | 6 |  |
 | `ccmanagers` | 🟢 live | 1 |  |
-| `corcoran` | 🟢 live | 2187 |  |
+| `corcoran` | 🟢 live | 2175 |  |
 | `dermot` | 🟢 live | 64 |  |
 | `durst` | 🟢 live | 22 |  |
-| `elliman` | 🟢 live | 2428 |  |
-| `glenwood` | 🟢 live | 32 |  |
-| `lisamgmt` | 🟢 live | 17 |  |
+| `elliman` | 🟢 live | 2445 |  |
+| `glenwood` | 🟢 live | 35 |  |
+| `greystar` | 🟢 live | 3 |  |
+| `lisamgmt` | 🟢 live | 16 |  |
 | `manhattanskyline` | 🟢 live | 21 |  |
 | `mirador` | 🟢 live | 12 |  |
-| `nooklyn` | 🟢 live | 877 |  |
+| `nooklyn` | 🟢 live | 868 |  |
 | `ogdencap` | 🟢 live | 38 |  |
 | `olnick` | 🟢 live | 13 |  |
-| `relatedrentals` | 🟢 live | 79 |  |
-| `rockrose` | 🟢 live | 52 |  |
-| `rudin` | 🟢 live | 13 |  |
+| `relatedrentals` | 🟢 live | 84 |  |
+| `rockrose` | 🟢 live | 51 |  |
+| `rudin` | 🟢 live | 11 |  |
 | `spherexx` | 🟢 live | 37 |  |
-| `stonehenge` | 🟢 live | 50 |  |
+| `stonehenge` | 🟢 live | 48 |  |
 | `stuytown` | 🟢 live | 207 |  |
 | `tfcornerstone` | 🟢 live | 126 |  |
-| `udr` | 🟢 live | 55 |  |
-| `greystar` | 🔴 down | — | returned 0 listings |
+| `udr` | 🟢 live | 53 |  |
 | `securecafe` | 🔴 down | — | returned 0 listings |
 <!-- FEED-STATUS:END -->
 
