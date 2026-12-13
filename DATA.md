@@ -3,13 +3,20 @@
 Pricefixed has two public surfaces:
 
 1. This repository is the reproducible collector and catalog builder.
-2. A future versioned release asset will be the supported way to consume a citywide
-   catalog snapshot.
+2. Versioned release assets are the supported way to consume a citywide catalog
+   snapshot.
 
-The repository does not currently distribute a citywide snapshot. In particular,
-the local `catalog.db` used for the August 7, 2026 build is a 17 GB working database
-and is intentionally not committed to Git. Do not treat a count in project
-documentation as a downloadable dataset.
+The first citywide snapshot is release
+[`data-2026-12-13`](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13):
+2,123,321 homes named by NYC agency records, one row per home, as CSV by borough and as
+SQLite. It uses the `nyc-public-records-v2` source policy attached to the release, which
+adds the agency sources collected after the v1 review below and still withholds listing
+feeds, archives and captured web pages. Its format is the one-row-per-home rollup described
+in the release README, not the `units.csv` bundle described under "Release format", which
+has not been published.
+
+The working `catalog.db` (about 20 GB) is intentionally not committed to Git. Do not treat
+a count in project documentation as a downloadable dataset.
 
 ## Current build, not a release
 
