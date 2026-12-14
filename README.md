@@ -150,7 +150,7 @@ maintenance is part of the work. Every feed is health-checked; when one breaks i
 shows up as broken, not as silence.
 
 <!-- FEED-STATUS:START -->
-**Feed status** — 23/25 live, checked 2026-12-13
+**Feed status** — 23/25 live, checked 2026-12-14
 
 | source | status | listings | note |
 |---|---|---|---|
@@ -170,13 +170,13 @@ shows up as broken, not as silence.
 | `ogdencap` | 🟢 live | 36 |  |
 | `olnick` | 🟢 live | 13 |  |
 | `relatedrentals` | 🟢 live | 80 |  |
-| `rockrose` | 🟢 live | 47 |  |
+| `rockrose` | 🟢 live | 45 |  |
 | `rudin` | 🟢 live | 12 |  |
 | `spherexx` | 🟢 live | 35 |  |
 | `stonehenge` | 🟢 live | 48 |  |
 | `stuytown` | 🟢 live | 203 |  |
 | `tfcornerstone` | 🟢 live | 121 |  |
-| `udr` | 🟢 live | 54 |  |
+| `udr` | 🟢 live | 53 |  |
 | `greystar` | 🔴 down | — | returned 0 listings |
 | `securecafe` | 🔴 down | — | returned 0 listings |
 <!-- FEED-STATUS:END -->
