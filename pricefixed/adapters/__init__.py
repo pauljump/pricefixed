@@ -24,6 +24,7 @@ from .spherexx import SpherexxAdapter
 from .stonehenge import StonehengeAdapter
 from .stuytown import StuyTownAdapter
 from .tfcornerstone import TFCornerstoneAdapter
+from .twotrees import TwoTreesAdapter
 from .udr import UDRAdapter
 
 ADAPTERS = {
@@ -53,6 +54,7 @@ ADAPTERS = {
         StonehengeAdapter,
         StuyTownAdapter,
         TFCornerstoneAdapter,
+        TwoTreesAdapter,
         UDRAdapter,
     )
 }

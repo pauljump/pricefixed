@@ -30,7 +30,7 @@ For the manager-by-manager research queue, see [`docs/manager-feed-map.md`](docs
 
 ## Tier 0 — Shipped (the reference implementations)
 
-Twenty live. Copy these when building new ones.
+Twenty-one live. Copy these when building new ones.
 
 | Source | Mechanism | Difficulty | Terms | Est. units | Status |
 |---|---|---|---|---|---|
@@ -54,6 +54,7 @@ Twenty live. Copy these when building new ones.
 | Rudin Residential | official availability page + public `/api/properties-json` | easy | | current listings with exact property address and apartment label | ✅ |
 | Related Rentals | official paginated NYC search + explicit unit detail pages | easy | | current listings with exact address and apartment label | ✅ |
 | Mirador Real Estate (Pan Am availability link) | public Luxury Presence GraphQL availability feed | easy | | 41 current NYC listings with exact listed address and apartment label | ✅ |
+| Two Trees Management | official site's same-host `/api/nestio` JSON (Nestio inventory) | easy | | 16 current listings across 4 buildings on 2026-12-21, exact address and apartment label | ✅ |
 
 ## Tier 1 — Platforms (the multipliers)
 
@@ -66,7 +67,7 @@ highest-leverage work left.
 | **MRI ProspectConnect** | Durst, Ogden CAP, others | CSRF + POST search per community code | 🔨 shipped for 2; find more communities |
 | **AppFolio** | dozens of small/mid operators | `{company}.appfolio.com/listings` — one shape, many subdomains | 🔨 enumerate NYC operators |
 | **Entrata** | mid-size operators | `{company}.entrata.com` availability API | 🔬 |
-| **Funnel / Nestio** | Dermot, Two Trees, Moinian, others | `nestiolistings.com/api/v2/` | 🔨 Dermot shipped; enumerate others |
+| **Funnel / Nestio** | Dermot, Two Trees, Moinian, others | `nestiolistings.com/api/v2/`, or a landlord's own proxy of it | 🔨 Dermot and Two Trees shipped; enumerate others |
 | **Spherexx / AdKast** | Marquis, Kings & Queens, LeFrak City | public `/ajax/getunitlist.asp` plus LeFrak's building/unit option endpoints | ✅ three confirmed portals; current vacancies only |
 | **RealPage / On-Site** | large operators | On-Site availability API | 🔬 |
 | **Rent Manager / Buildium** | long tail of small operators | per-vendor API | 🔬 |
@@ -102,7 +103,7 @@ highest-leverage work left.
 | UDR | ~2,600 | official `apartments-pricing` pages with apartment-specific JSON-LD | ✅ |
 | Rose Associates | ~3,000 | own portal | 🔬 |
 | Bozzuto | ~2,000 | Algolia index | 🔨 |
-| Two Trees | ~2,000 | Nestio (see platform) | 🔬 |
+| Two Trees | ~2,000 | official `twotreesny.com/api/nestio` (Nestio inventory, residential group) | ✅ current vacancies; portfolio incomplete |
 | Rockrose / RXR / Extell | official property pages plus RentCafe where linked | Rockrose selected listing cards are collected; linked RentCafe remains property-specific | 🔨 |
 | Pan Am Equities / Mirador Real Estate | ~1,000 | Pan Am's official `AVAILABILITIES` link → Mirador public GraphQL feed | ✅ current Mirador feed; not a complete Pan Am roster |
 
