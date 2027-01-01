@@ -28,7 +28,7 @@ Second brokerage: Douglas Elliman (MLS-backed).
 - **`elliman` adapter** (`pricefixed/adapters/elliman.py`) — current NYC rental listings from
   Douglas Elliman's core API (`core.api.elliman.com`), which is backed by the Trestle/CoreLogic
   MLS feed. Same IDX/RLS ride-along as `corcoran`: one adapter, a large slice of the broker
-  market, no feed license.
+  market.
 - Requests `statuses:["Active"]` + `listingTypes:["ResidentialLease"]` only — current on-market
   rentals — with a defensive `_is_active` guard (drops any row with a close date/price) so the
   `Closed` sold/rented history the same API serves can never leak into the open dataset.
@@ -38,14 +38,14 @@ Second brokerage: Douglas Elliman (MLS-backed).
 
 ## [0.4.0] - 2026-07-11
 
-Go upstream: the brokerage/IDX backdoor.
+Go upstream: the brokerage syndication feed.
 
 ### Added
 - **`corcoran` adapter** (`pricefixed/adapters/corcoran.py`) — current NYC rental listings
   from Corcoran's public backend API. A brokerage's search returns its own exclusives **plus**
   every listing syndicated to it via IDX/MLS (the REBNY RLS feed), so one adapter rides that
-  syndication and reaches a large slice of the whole broker-listed market — no feed license
-  required (~44 of every ~250 rows sampled are IDX, i.e. other brokers' listings).
+  syndication and reaches a large slice of the whole broker-listed market
+  (~44 of every ~250 rows sampled are IDX, i.e. other brokers' listings).
 - Pulls **active, on-market listings only** (`transactionTypes:["for-rent"]`, never a closed
   status), with a defensive `_is_active` filter so no sold/rented history can leak into the
   open dataset. The closed-rent history the same backend can serve is deliberately out of scope.

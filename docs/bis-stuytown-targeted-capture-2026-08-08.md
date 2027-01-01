@@ -25,7 +25,7 @@ shared BBL cannot be used to assign that identifier to one address.
 
 The BIS index pages and the browser-visible PDF form references are the source
 URLs. The browser download cache retains the raw PDF bytes under
-`/Users/mini-home/Downloads/CofoDocumentContentServlet (N).pdf`; the following
+`<your downloads>/CofoDocumentContentServlet (N).pdf`; the following
 representative files were retained and hashed during review:
 
 | Source | Browser-visible PDF reference | SHA-256 | Finding |

@@ -6,7 +6,7 @@ This is the point of the project: not nine scrapers, but a repeatable way to tur
 
 Do the highest-leverage sources first (this is why the map is tiered):
 
-1. **Brokerages, for the IDX/RLS backdoor.** One brokerage adapter (Corcoran shipped; Elliman, Compass next) rides that brokerage's IDX/MLS syndication and pulls a large slice of the whole broker-listed market — no feed license. See the brokerage recipe below. Highest leverage per adapter.
+1. **The brokerage syndication feed.** One brokerage adapter (Corcoran shipped; Elliman, Compass next) rides that brokerage's IDX/MLS syndication and pulls a large slice of the whole broker-listed market. See the brokerage recipe below. Highest leverage per adapter.
 2. **Platforms** (Tier 1). Each one is many landlords for one adapter. RentCafe, MRI ProspectConnect, AppFolio, Entrata, Funnel/Nestio. Crack the platform, then enumerate every NYC landlord on it and register each as a config entry, not a new file.
 3. **Big portfolios** (Tier 2) that run their own sites.
 4. **Broker marketplaces** (Tier 3).
@@ -35,7 +35,7 @@ A platform adapter is worth ten landlord adapters. Once you have the platform's 
 
 Examples already in the repo: `securecafe.py` (Yardi/RentCafe portals), `durst.py` and `ogdencap.py` (MRI ProspectConnect). Copy their structure.
 
-## The brokerage recipe (the IDX backdoor)
+## The brokerage recipe (the syndication feed)
 
 A brokerage adapter is the highest-leverage of all: it rides the brokerage's own IDX/MLS access to the REBNY RLS feed, so you pull far beyond that one brokerage's exclusives. The move:
 

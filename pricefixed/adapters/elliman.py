@@ -3,7 +3,7 @@
 Elliman's core API (`core.api.elliman.com`) is backed by the Trestle/CoreLogic MLS feed,
 so — like Corcoran — its search returns far beyond Elliman's own exclusives: it's the
 broker market riding the RLS/MLS syndication. One adapter, a large slice of the whole
-listed market, no feed license. (See `corcoran.py` and FEEDS.md for the shared method.)
+listed market. (See `corcoran.py` and FEEDS.md for the shared method.)
 
 Same open/private line: we request ONLY `statuses:["Active"]` + `listingTypes:["ResidentialLease"]`
 — current on-market rentals. The same endpoint will serve the `Closed` sold/rented *history*

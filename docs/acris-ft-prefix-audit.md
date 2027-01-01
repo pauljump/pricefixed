@@ -15,9 +15,9 @@ replay idempotent.
 
 The duplicate-work audit then checked the existing external build artifacts:
 
-- `/Users/mini-home/pricefixed-build/acris-unit-source-working.db` already contains
+- `./acris-unit-source-working.db` already contains
   all 3,688 `FT_` rows, and all are marked resolved.
-- `/Users/mini-home/pricefixed-build/catalog.db` already contains the corresponding
+- `./catalog.db` already contains the corresponding
   ACRIS observations and unit matches.
 - Therefore this lane adds **zero new canonical units**. No rows were merged a
   second time.

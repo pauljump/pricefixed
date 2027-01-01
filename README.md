@@ -238,10 +238,6 @@ python3 catalog.py --source hpd_violations --boro BX --limit 1000 --db catalog.d
 python3 catalog.py --source hpd_omo_work_orders --boro BX --limit 1000 --db catalog.db
 python3 catalog.py --source acris_property_legals --boro MN --limit 1000 --db catalog.db
 python3 acquire.py --db catalog.db --source acris_unit_legals --page-size 10000 --pages 1
-python3 catalog.py --source vayo_all_nyc_units --vayo-db /path/to/all_nyc_units.db --limit 25000 --db catalog.db
-python3 catalog.py --source vayo_streeteasy_unit_summary --vayo-db /path/to/se_listings.db --limit 10000 --db catalog.db
-python3 catalog.py --source vayo_elliman_mls_archive --vayo-db /path/to/elliman_mls.db --limit 25000 --db catalog.db
-python3 catalog.py --source vayo_corcoran_archive --vayo-db /path/to/corcoran.db --limit 10000 --db catalog.db
 python3 catalog.py --source annualized_sales --boro MN --limit 1000 --db catalog.db
 python3 catalog.py --source evictions --boro BX --limit 1000 --db catalog.db
 python3 catalog.py --source dob_now_jobs --boro MN --limit 1000 --db catalog.db
