@@ -160,14 +160,14 @@ shows up as broken, not as silence.
 | source | status | listings | note |
 |---|---|---|---|
 | `appfolio` | 🟢 live | 13 |  |
-| `avalonbay` | 🟢 live | 212 |  |
+| `avalonbay` | 🟢 live | 211 |  |
 | `brodsky` | 🟢 live | 6 |  |
 | `ccmanagers` | 🟢 live | 1 |  |
-| `corcoran` | 🟢 live | 1877 |  |
+| `corcoran` | 🟢 live | 1890 |  |
 | `dermot` | 🟢 live | 56 |  |
 | `durst` | 🟢 live | 26 |  |
-| `elliman` | 🟢 live | 2240 |  |
-| `glenwood` | 🟢 live | 25 |  |
+| `elliman` | 🟢 live | 2096 |  |
+| `glenwood` | 🟢 live | 26 |  |
 | `greystar` | 🟢 live | 2 |  |
 | `lisamgmt` | 🟢 live | 14 |  |
 | `manhattanskyline` | 🟢 live | 17 |  |
@@ -180,7 +180,7 @@ shows up as broken, not as silence.
 | `rudin` | 🟢 live | 17 |  |
 | `spherexx` | 🟢 live | 38 |  |
 | `stonehenge` | 🟢 live | 46 |  |
-| `stuytown` | 🟢 live | 214 |  |
+| `stuytown` | 🟢 live | 213 |  |
 | `tfcornerstone` | 🟢 live | 118 |  |
 | `udr` | 🟢 live | 60 |  |
 | `securecafe` | 🔴 down | — | returned 0 listings |
