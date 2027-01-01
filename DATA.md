@@ -8,7 +8,8 @@ Pricefixed has two public surfaces:
 
 The first citywide snapshot is release
 [`data-2026-12-13`](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13):
-2,123,321 homes named by NYC agency records, one row per home, as CSV by borough and as
+2,123,321 homes from NYC agency records (1,828,414 named by a record, 294,907 houses
+inferred from records), one row per home, as CSV by borough and as
 SQLite. It uses the `nyc-public-records-v2` source policy attached to the release, which
 adds the agency sources collected after the v1 review below and still withholds listing
 feeds, archives and captured web pages. Its format is the one-row-per-home rollup described

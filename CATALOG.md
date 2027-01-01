@@ -47,12 +47,10 @@ has?"; a canonical unit answers "which apartment did a source identify?"; and an
 addressable unit answers "which identified apartment is tied to an exact official
 premise address?"
 
-This is a working build, not yet a published data release. Its counts are reported so
-the methodology can be audited; downstream consumers should use a versioned release
-asset and manifest once one is published. [`DATA.md`](DATA.md) defines that interface.
-
-The running coverage, evidence-lane, backlog, and storage-maintenance record is kept in
-[`COVERAGE_PROGRESS.md`](../../pricefixed-build/COVERAGE_PROGRESS.md).
+This is a working build, not the published data. Its counts are reported so the method
+can be checked. To use the data, download the
+[December 13, 2026 release](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13).
+[`DATA.md`](DATA.md) describes it.
 
 To build or resume the count layer after importing PLUTO:
 

@@ -1,6 +1,6 @@
 # pricefixed
 
-[![feed status](https://github.com/pauljump/pricefixed/actions/workflows/healthcheck.yml/badge.svg)](https://github.com/pauljump/pricefixed/actions/workflows/healthcheck.yml)
+**Download the data: [2,123,321 NYC homes from public records](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13)** (December 13, 2026)
 
 **Open tools for pulling NYC apartment listings, public records, and unit history into one place.**
 
@@ -9,7 +9,7 @@ price history the listing sites throw away, and build a local apartment database
 the source attached to every record.
 
 The first citywide download is up: the [December 13, 2026 release](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13)
-has 2,123,321 homes named by NYC agency records, one row per home, as CSV and SQLite.
+has 2,123,321 homes from NYC agency records, one row per home, as CSV and SQLite.
 The full working database (about 20 GB) is still local only. [`DATA.md`](DATA.md)
 explains the difference and how to export CSVs from a local build.
 
@@ -41,7 +41,7 @@ who can check the work, add sources, and build useful things on top of it.
 | Housing registry builder | maintained | Run `catalog.py` to turn listings and public records into building/unit records. |
 | Citywide build | public-records part published | Download the [December 13, 2026 release](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13): 2,123,321 homes from NYC public records. The August 7, 2026 local build contains 3,044,550 unit records. The full database is still local only. |
 
-That 3.04M number is not a claim that we found every NYC home. NYC has about 3.7M
+The 3.04M number is the local build, not the download, and it is not a claim that we found every NYC home. NYC has about 3.7M
 housing units, so this is about 82% by the count we are using. Every row keeps the
 source that got it there, and the known gaps are written down in [`CATALOG.md`](CATALOG.md).
 
@@ -133,7 +133,7 @@ asking anyone to trust a mystery row.
 
 You do not have to write the glue. The tools are the primitive; the inventory is yours to shape. Ask for *"every 1-bedroom under $3,000 that dropped its price this week"* and it composes the feeds, the history, and the building record to answer. See [`AGENTS.md`](AGENTS.md) for how any LLM should drive this repo.
 
-The bigger move: point your agent at the source map ([`FEEDS.md`](FEEDS.md)) and the compile method ([`COMPILE.md`](COMPILE.md)), and it builds new adapters row by row. The ten below are reference implementations. Compiling the rest is a crank anyone, human or AI, can turn.
+The bigger move: point your agent at the source map ([`FEEDS.md`](FEEDS.md)) and the compile method ([`COMPILE.md`](COMPILE.md)), and it builds new adapters row by row. The sources below are reference implementations. Compiling the rest is a crank anyone, human or AI, can turn.
 
 ## Sources
 
@@ -252,12 +252,12 @@ python3 catalog.py --coverage --listings listings.db --db catalog.db
 
 Two engine passes turn the raw record into something you can act on:
 
-- **Who owns what** (`python build_record.py --portfolios`) groups buildings by shared
+- **Who owns what** (`python3 build_record.py --portfolios`) groups buildings by shared
   HPD business address, so one landlord hiding behind a pile of LLCs can still show up
   as one pattern. In the Bronx, one business address ties together **96 buildings
   across 25 LLCs, with 700 HPD violations, 77 evictions, and 250 complaints.** Real
   row, not a demo.
-- **Dedupe** (`python scrape.py --dedupe`) finds the same apartment when it shows up in
+- **Dedupe** (`python3 scrape.py --dedupe`) finds the same apartment when it shows up in
   more than one feed, so you do not count it twice.
 
 ## Prior art, and how this is different
