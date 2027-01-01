@@ -1,6 +1,6 @@
 # pricefixed
 
-[![feed status](https://github.com/pauljump/pricefixed/actions/workflows/healthcheck.yml/badge.svg)](https://github.com/pauljump/pricefixed/actions/workflows/healthcheck.yml) · **launch page: [pricefixed.polyfeeds.dev](https://pricefixed.polyfeeds.dev)**
+[![feed status](https://github.com/pauljump/pricefixed/actions/workflows/healthcheck.yml/badge.svg)](https://github.com/pauljump/pricefixed/actions/workflows/healthcheck.yml)
 
 **Open tools for pulling NYC apartment listings, public records, and unit history into one place.**
 
@@ -8,9 +8,10 @@ Pricefixed is software first. The repo lets you pull public listing data, keep t
 price history the listing sites throw away, and build a local apartment database with
 the source attached to every record.
 
-I have a citywide build locally, but the multi-gigabyte database is **not on GitHub
-yet**. [`DATA.md`](DATA.md) explains what will be in the first public download and how
-to export CSVs from a local build.
+The first citywide download is up: the [December 13, 2026 release](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13)
+has 2,123,321 homes named by NYC agency records, one row per home, as CSV and SQLite.
+The full working database (about 20 GB) is still local only. [`DATA.md`](DATA.md)
+explains the difference and how to export CSVs from a local build.
 
 The rent number on your lease was not set by a person. It was set by software.
 Landlords feed their vacancies into shared pricing tools like RealPage's YieldStar,
@@ -38,7 +39,7 @@ who can check the work, add sources, and build useful things on top of it.
 | Listing collectors | maintained | Run `python3 scrape.py` to create your own `listings.db` and preserve future price history. |
 | Building public record | maintained | Run `python3 build_record.py` against NYC public sources. |
 | Housing registry builder | maintained | Run `catalog.py` to turn listings and public records into building/unit records. |
-| Citywide build | built, not yet published | The August 7, 2026 local build contains 3,044,550 unit records. It still needs a public download before anyone else can use it directly. |
+| Citywide build | public-records part published | Download the [December 13, 2026 release](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13): 2,123,321 homes from NYC public records. The August 7, 2026 local build contains 3,044,550 unit records. The full database is still local only. |
 
 That 3.04M number is not a claim that we found every NYC home. NYC has about 3.7M
 housing units, so this is about 82% by the count we are using. Every row keeps the
@@ -104,16 +105,20 @@ Run it on a cron and `price_history` becomes something no listing site will sell
 
 ## Public download
 
-The repo does **not** currently include the citywide database. There is no GitHub
-download for the 3.04M-unit build yet.
+The first snapshot is a normal GitHub release download:
+[NYC homes from public records, 2026-12-13](https://github.com/pauljump/pricefixed/releases/tag/data-2026-12-13).
+It has:
 
-When the first snapshot is published, it will be a normal release download with:
+- `homes-all-nyc.csv.gz`: 2,123,321 homes, one row each, plus one file per borough
+- `homes.sqlite.gz`: the same homes as one SQLite table
+- `buildings-all-nyc.csv.gz`: 1,050,933 residential buildings, with homes named and homes still unnamed
+- `manifest.json`: row counts and checksums
+- `source-policy.json`: the exact sources used
 
-- `units.csv`
-- `unit_observations.csv`
-- `sources.csv`
-- `manifest.json`
-- `quality-report.json`
+The release uses only NYC agency records, plus houses inferred from them. Listing
+feeds, archived listing data and captured web pages are left out, and so is any home
+named only by them. There are no rents in it. The full 3.04M-unit build is still local
+only.
 
 No raw source dumps. No private working files. Just the rows people need to inspect,
 join, challenge, and build on.
